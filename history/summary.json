@@ -4,17 +4,17 @@
     "url": "https://knowasiak.com",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "website",
-    "status": "down",
+    "status": "up",
     "uptime": "65.74%",
-    "uptimeDay": "91.92%",
-    "uptimeWeek": "98.60%",
+    "uptimeDay": "91.33%",
+    "uptimeWeek": "98.52%",
     "uptimeMonth": "79.78%",
     "uptimeYear": "65.74%",
-    "time": 518,
-    "timeDay": 541,
-    "timeWeek": 461,
-    "timeMonth": 611,
-    "timeYear": 518,
+    "time": 519,
+    "timeDay": 553,
+    "timeWeek": 471,
+    "timeMonth": 613,
+    "timeYear": 519,
     "dailyMinutesDown": {
       "2026-10-09": 8,
       "2026-10-11": 23,
@@ -62,7 +62,7 @@
       "2026-12-09": 6,
       "2026-12-10": 18,
       "2026-12-11": 63,
-      "2026-12-12": 53
+      "2026-12-12": 62
     }
   },
   {
@@ -74,7 +74,7 @@
     "uptime": "65.77%",
     "uptimeDay": "91.94%",
     "uptimeWeek": "98.62%",
-    "uptimeMonth": "79.78%",
+    "uptimeMonth": "79.80%",
     "uptimeYear": "65.77%",
     "time": 395,
     "timeDay": 596,
@@ -136,17 +136,17 @@
     "url": "https://knowasiak.com/health.php",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "app-and-database",
-    "status": "down",
-    "uptime": "65.55%",
-    "uptimeDay": "91.26%",
-    "uptimeWeek": "98.53%",
+    "status": "up",
+    "uptime": "65.54%",
+    "uptimeDay": "90.67%",
+    "uptimeWeek": "98.44%",
     "uptimeMonth": "79.77%",
-    "uptimeYear": "65.55%",
-    "time": 244,
-    "timeDay": 293,
-    "timeWeek": 271,
-    "timeMonth": 238,
-    "timeYear": 244,
+    "uptimeYear": "65.54%",
+    "time": 245,
+    "timeDay": 297,
+    "timeWeek": 274,
+    "timeMonth": 239,
+    "timeYear": 245,
     "dailyMinutesDown": {
       "2026-10-11": 22,
       "2026-10-12": 10,
@@ -194,7 +194,7 @@
       "2026-12-09": 6,
       "2026-12-10": 17,
       "2026-12-11": 60,
-      "2026-12-12": 66
+      "2026-12-12": 75
     }
   }
 ]
