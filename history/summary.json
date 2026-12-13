@@ -6,8 +6,8 @@
     "slug": "website",
     "status": "down",
     "uptime": "66.11%",
-    "uptimeDay": "89.37%",
-    "uptimeWeek": "97.61%",
+    "uptimeDay": "88.93%",
+    "uptimeWeek": "97.55%",
     "uptimeMonth": "82.49%",
     "uptimeYear": "66.11%",
     "time": 510,
@@ -63,7 +63,7 @@
       "2026-12-10": 18,
       "2026-12-11": 63,
       "2026-12-12": 154,
-      "2026-12-13": 0
+      "2026-12-13": 7
     }
   },
   {
@@ -72,11 +72,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "explore",
     "status": "up",
-    "uptime": "66.14%",
+    "uptime": "66.15%",
     "uptimeDay": "88.94%",
     "uptimeWeek": "97.70%",
-    "uptimeMonth": "82.52%",
-    "uptimeYear": "66.14%",
+    "uptimeMonth": "82.53%",
+    "uptimeYear": "66.15%",
     "time": 402,
     "timeDay": 433,
     "timeWeek": 475,
@@ -138,11 +138,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "app-and-database",
     "status": "down",
-    "uptime": "65.93%",
-    "uptimeDay": "88.59%",
-    "uptimeWeek": "97.55%",
+    "uptime": "65.92%",
+    "uptimeDay": "88.14%",
+    "uptimeWeek": "97.49%",
     "uptimeMonth": "82.49%",
-    "uptimeYear": "65.93%",
+    "uptimeYear": "65.92%",
     "time": 250,
     "timeDay": 279,
     "timeWeek": 279,
@@ -195,7 +195,8 @@
       "2026-12-09": 6,
       "2026-12-10": 17,
       "2026-12-11": 60,
-      "2026-12-12": 164
+      "2026-12-12": 164,
+      "2026-12-13": 6
     }
   }
 ]
