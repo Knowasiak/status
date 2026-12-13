@@ -5,13 +5,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "website",
     "status": "down",
-    "uptime": "66.11%",
-    "uptimeDay": "88.93%",
-    "uptimeWeek": "97.55%",
+    "uptime": "66.08%",
+    "uptimeDay": "87.24%",
+    "uptimeWeek": "97.23%",
     "uptimeMonth": "82.49%",
-    "uptimeYear": "66.11%",
+    "uptimeYear": "66.08%",
     "time": 510,
-    "timeDay": 442,
+    "timeDay": 453,
     "timeWeek": 464,
     "timeMonth": 578,
     "timeYear": 510,
@@ -63,7 +63,7 @@
       "2026-12-10": 18,
       "2026-12-11": 63,
       "2026-12-12": 154,
-      "2026-12-13": 7
+      "2026-12-13": 40
     }
   },
   {
@@ -71,17 +71,17 @@
     "url": "https://knowasiak.com/explore",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "explore",
-    "status": "up",
-    "uptime": "66.15%",
-    "uptimeDay": "88.94%",
+    "status": "down",
+    "uptime": "66.16%",
+    "uptimeDay": "89.49%",
     "uptimeWeek": "97.70%",
-    "uptimeMonth": "82.53%",
-    "uptimeYear": "66.15%",
-    "time": 402,
+    "uptimeMonth": "82.61%",
+    "uptimeYear": "66.16%",
+    "time": 401,
     "timeDay": 433,
-    "timeWeek": 475,
-    "timeMonth": 420,
-    "timeYear": 402,
+    "timeWeek": 469,
+    "timeMonth": 417,
+    "timeYear": 401,
     "dailyMinutesDown": {
       "2026-10-09": 7,
       "2026-10-11": 23,
@@ -129,7 +129,8 @@
       "2026-12-09": 6,
       "2026-12-10": 18,
       "2026-12-11": 49,
-      "2026-12-12": 158
+      "2026-12-12": 158,
+      "2026-12-13": 0
     }
   },
   {
@@ -138,13 +139,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "app-and-database",
     "status": "down",
-    "uptime": "65.92%",
-    "uptimeDay": "88.14%",
-    "uptimeWeek": "97.49%",
+    "uptime": "65.90%",
+    "uptimeDay": "86.41%",
+    "uptimeWeek": "97.16%",
     "uptimeMonth": "82.49%",
-    "uptimeYear": "65.92%",
+    "uptimeYear": "65.90%",
     "time": 250,
-    "timeDay": 279,
+    "timeDay": 273,
     "timeWeek": 279,
     "timeMonth": 252,
     "timeYear": 250,
@@ -196,7 +197,7 @@
       "2026-12-10": 17,
       "2026-12-11": 60,
       "2026-12-12": 164,
-      "2026-12-13": 6
+      "2026-12-13": 39
     }
   }
 ]
