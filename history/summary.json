@@ -4,17 +4,17 @@
     "url": "https://knowasiak.com",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "website",
-    "status": "down",
+    "status": "up",
     "uptime": "67.59%",
-    "uptimeDay": "98.53%",
-    "uptimeWeek": "95.98%",
+    "uptimeDay": "98.24%",
+    "uptimeWeek": "95.94%",
     "uptimeMonth": "92.91%",
     "uptimeYear": "67.59%",
-    "time": 525,
-    "timeDay": 478,
-    "timeWeek": 525,
-    "timeMonth": 604,
-    "timeYear": 525,
+    "time": 555,
+    "timeDay": 1391,
+    "timeWeek": 608,
+    "timeMonth": 658,
+    "timeYear": 555,
     "dailyMinutesDown": {
       "2026-10-09": 8,
       "2026-10-11": 23,
@@ -66,7 +66,7 @@
       "2026-12-13": 83,
       "2026-12-14": 28,
       "2026-12-15": 46,
-      "2026-12-16": 8
+      "2026-12-16": 12
     }
   },
   {
@@ -74,17 +74,17 @@
     "url": "https://knowasiak.com/explore",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "explore",
-    "status": "down",
+    "status": "up",
     "uptime": "67.66%",
-    "uptimeDay": "98.22%",
-    "uptimeWeek": "96.43%",
+    "uptimeDay": "97.92%",
+    "uptimeWeek": "96.39%",
     "uptimeMonth": "93.02%",
     "uptimeYear": "67.66%",
-    "time": 420,
-    "timeDay": 440,
-    "timeWeek": 503,
-    "timeMonth": 457,
-    "timeYear": 420,
+    "time": 425,
+    "timeDay": 554,
+    "timeWeek": 515,
+    "timeMonth": 465,
+    "timeYear": 425,
     "dailyMinutesDown": {
       "2026-10-09": 7,
       "2026-10-11": 23,
@@ -136,7 +136,7 @@
       "2026-12-13": 43,
       "2026-12-14": 27,
       "2026-12-15": 49,
-      "2026-12-16": 7
+      "2026-12-16": 12
     }
   },
   {
@@ -144,17 +144,17 @@
     "url": "https://knowasiak.com/health.php",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "app-and-database",
-    "status": "down",
-    "uptime": "67.43%",
-    "uptimeDay": "98.29%",
-    "uptimeWeek": "95.93%",
+    "status": "up",
+    "uptime": "67.42%",
+    "uptimeDay": "97.99%",
+    "uptimeWeek": "95.89%",
     "uptimeMonth": "92.91%",
-    "uptimeYear": "67.43%",
-    "time": 265,
-    "timeDay": 273,
-    "timeWeek": 314,
-    "timeMonth": 283,
-    "timeYear": 265,
+    "uptimeYear": "67.42%",
+    "time": 266,
+    "timeDay": 295,
+    "timeWeek": 316,
+    "timeMonth": 285,
+    "timeYear": 266,
     "dailyMinutesDown": {
       "2026-10-11": 22,
       "2026-10-12": 10,
@@ -206,7 +206,7 @@
       "2026-12-13": 82,
       "2026-12-14": 26,
       "2026-12-15": 48,
-      "2026-12-16": 7
+      "2026-12-16": 11
     }
   }
 ]
