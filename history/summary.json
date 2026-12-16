@@ -4,17 +4,17 @@
     "url": "https://knowasiak.com",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "website",
-    "status": "down",
-    "uptime": "67.70%",
-    "uptimeDay": "97.69%",
-    "uptimeWeek": "95.83%",
+    "status": "up",
+    "uptime": "67.69%",
+    "uptimeDay": "97.35%",
+    "uptimeWeek": "95.78%",
     "uptimeMonth": "93.72%",
-    "uptimeYear": "67.70%",
-    "time": 547,
-    "timeDay": 876,
-    "timeWeek": 593,
-    "timeMonth": 638,
-    "timeYear": 547,
+    "uptimeYear": "67.69%",
+    "time": 546,
+    "timeDay": 838,
+    "timeWeek": 590,
+    "timeMonth": 635,
+    "timeYear": 546,
     "dailyMinutesDown": {
       "2026-10-09": 8,
       "2026-10-11": 23,
@@ -66,7 +66,7 @@
       "2026-12-13": 83,
       "2026-12-14": 28,
       "2026-12-15": 46,
-      "2026-12-16": 29
+      "2026-12-16": 34
     }
   },
   {
@@ -74,15 +74,15 @@
     "url": "https://knowasiak.com/explore",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "explore",
-    "status": "down",
+    "status": "up",
     "uptime": "67.77%",
-    "uptimeDay": "98.22%",
-    "uptimeWeek": "96.35%",
+    "uptimeDay": "97.89%",
+    "uptimeWeek": "96.30%",
     "uptimeMonth": "93.85%",
     "uptimeYear": "67.77%",
     "time": 421,
     "timeDay": 469,
-    "timeWeek": 507,
+    "timeWeek": 506,
     "timeMonth": 457,
     "timeYear": 421,
     "dailyMinutesDown": {
@@ -136,7 +136,7 @@
       "2026-12-13": 43,
       "2026-12-14": 27,
       "2026-12-15": 49,
-      "2026-12-16": 22
+      "2026-12-16": 27
     }
   },
   {
@@ -144,17 +144,17 @@
     "url": "https://knowasiak.com/health.php",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "app-and-database",
-    "status": "down",
+    "status": "up",
     "uptime": "67.53%",
-    "uptimeDay": "97.90%",
-    "uptimeWeek": "95.79%",
+    "uptimeDay": "97.56%",
+    "uptimeWeek": "95.74%",
     "uptimeMonth": "93.73%",
     "uptimeYear": "67.53%",
-    "time": 265,
-    "timeDay": 264,
-    "timeWeek": 312,
+    "time": 264,
+    "timeDay": 258,
+    "timeWeek": 311,
     "timeMonth": 281,
-    "timeYear": 265,
+    "timeYear": 264,
     "dailyMinutesDown": {
       "2026-10-11": 22,
       "2026-10-12": 10,
@@ -206,7 +206,7 @@
       "2026-12-13": 82,
       "2026-12-14": 26,
       "2026-12-15": 48,
-      "2026-12-16": 27
+      "2026-12-16": 32
     }
   }
 ]
