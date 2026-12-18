@@ -146,17 +146,17 @@
     "url": "https://knowasiak.com/health.php",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "app-and-database",
-    "status": "down",
+    "status": "up",
     "uptime": "68.28%",
-    "uptimeDay": "96.85%",
-    "uptimeWeek": "95.58%",
-    "uptimeMonth": "98.68%",
+    "uptimeDay": "96.34%",
+    "uptimeWeek": "95.51%",
+    "uptimeMonth": "98.67%",
     "uptimeYear": "68.28%",
-    "time": 272,
-    "timeDay": 368,
-    "timeWeek": 326,
-    "timeMonth": 293,
-    "timeYear": 272,
+    "time": 274,
+    "timeDay": 389,
+    "timeWeek": 330,
+    "timeMonth": 296,
+    "timeYear": 274,
     "dailyMinutesDown": {
       "2026-10-11": 22,
       "2026-10-12": 10,
@@ -210,7 +210,7 @@
       "2026-12-15": 48,
       "2026-12-16": 49,
       "2026-12-17": 43,
-      "2026-12-18": 6
+      "2026-12-18": 14
     }
   }
 ]
