@@ -4,17 +4,17 @@
     "url": "https://knowasiak.com",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "website",
-    "status": "down",
-    "uptime": "68.86%",
-    "uptimeDay": "96.63%",
-    "uptimeWeek": "96.31%",
-    "uptimeMonth": "98.64%",
-    "uptimeYear": "68.86%",
-    "time": 538,
-    "timeDay": 555,
-    "timeWeek": 579,
-    "timeMonth": 621,
-    "timeYear": 538,
+    "status": "up",
+    "uptime": "68.85%",
+    "uptimeDay": "96.22%",
+    "uptimeWeek": "96.25%",
+    "uptimeMonth": "98.62%",
+    "uptimeYear": "68.85%",
+    "time": 537,
+    "timeDay": 539,
+    "timeWeek": 575,
+    "timeMonth": 618,
+    "timeYear": 537,
     "dailyMinutesDown": {
       "2026-10-09": 8,
       "2026-10-11": 23,
@@ -69,7 +69,7 @@
       "2026-12-16": 47,
       "2026-12-17": 42,
       "2026-12-18": 23,
-      "2026-12-19": 25
+      "2026-12-19": 31
     }
   },
   {
@@ -77,17 +77,17 @@
     "url": "https://knowasiak.com/explore",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "explore",
-    "status": "down",
-    "uptime": "68.94%",
-    "uptimeDay": "96.79%",
-    "uptimeWeek": "96.83%",
-    "uptimeMonth": "98.78%",
-    "uptimeYear": "68.94%",
-    "time": 415,
-    "timeDay": 360,
-    "timeWeek": 450,
-    "timeMonth": 448,
-    "timeYear": 415,
+    "status": "up",
+    "uptime": "68.93%",
+    "uptimeDay": "96.38%",
+    "uptimeWeek": "96.77%",
+    "uptimeMonth": "98.77%",
+    "uptimeYear": "68.93%",
+    "time": 414,
+    "timeDay": 353,
+    "timeWeek": 447,
+    "timeMonth": 447,
+    "timeYear": 414,
     "dailyMinutesDown": {
       "2026-10-09": 7,
       "2026-10-11": 23,
@@ -142,7 +142,7 @@
       "2026-12-16": 40,
       "2026-12-17": 36,
       "2026-12-18": 23,
-      "2026-12-19": 24
+      "2026-12-19": 30
     }
   },
   {
@@ -150,17 +150,17 @@
     "url": "https://knowasiak.com/health.php",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "app-and-database",
-    "status": "down",
+    "status": "up",
     "uptime": "68.70%",
-    "uptimeDay": "96.27%",
-    "uptimeWeek": "96.11%",
-    "uptimeMonth": "98.57%",
+    "uptimeDay": "95.85%",
+    "uptimeWeek": "96.05%",
+    "uptimeMonth": "98.55%",
     "uptimeYear": "68.70%",
-    "time": 276,
-    "timeDay": 290,
-    "timeWeek": 326,
+    "time": 275,
+    "timeDay": 287,
+    "timeWeek": 325,
     "timeMonth": 297,
-    "timeYear": 276,
+    "timeYear": 275,
     "dailyMinutesDown": {
       "2026-10-12": 10,
       "2026-10-13": 117,
@@ -214,7 +214,7 @@
       "2026-12-16": 49,
       "2026-12-17": 43,
       "2026-12-18": 41,
-      "2026-12-19": 27
+      "2026-12-19": 33
     }
   }
 ]
