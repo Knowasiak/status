@@ -6,9 +6,9 @@
     "slug": "website",
     "status": "down",
     "uptime": "69.26%",
-    "uptimeDay": "92.18%",
-    "uptimeWeek": "96.59%",
-    "uptimeMonth": "98.39%",
+    "uptimeDay": "91.62%",
+    "uptimeWeek": "96.51%",
+    "uptimeMonth": "98.37%",
     "uptimeYear": "69.26%",
     "time": 520,
     "timeDay": 372,
@@ -67,7 +67,7 @@
       "2026-12-17": 42,
       "2026-12-18": 23,
       "2026-12-19": 95,
-      "2026-12-20": 37
+      "2026-12-20": 45
     }
   },
   {
@@ -75,19 +75,19 @@
     "url": "https://knowasiak.com/explore",
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "explore",
-    "status": "up",
-    "uptime": "69.30%",
-    "uptimeDay": "93.35%",
+    "status": "down",
+    "uptime": "69.33%",
+    "uptimeDay": "93.33%",
     "uptimeWeek": "96.95%",
     "uptimeMonth": "98.59%",
-    "uptimeYear": "69.30%",
-    "time": 408,
-    "timeDay": 335,
-    "timeWeek": 424,
-    "timeMonth": 433,
-    "timeYear": 408,
+    "uptimeYear": "69.33%",
+    "time": 407,
+    "timeDay": 330,
+    "timeWeek": 421,
+    "timeMonth": 432,
+    "timeYear": 407,
     "dailyMinutesDown": {
-      "2026-10-13": 75,
+      "2026-10-13": 47,
       "2026-10-14": 5,
       "2026-10-16": 59,
       "2026-10-17": 18,
@@ -147,11 +147,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/knowasiak.com.ico",
     "slug": "app-and-database",
     "status": "down",
-    "uptime": "69.22%",
-    "uptimeDay": "92.48%",
-    "uptimeWeek": "96.46%",
-    "uptimeMonth": "98.34%",
-    "uptimeYear": "69.22%",
+    "uptime": "69.21%",
+    "uptimeDay": "91.92%",
+    "uptimeWeek": "96.38%",
+    "uptimeMonth": "98.32%",
+    "uptimeYear": "69.21%",
     "time": 272,
     "timeDay": 251,
     "timeWeek": 311,
@@ -204,7 +204,7 @@
       "2026-12-17": 43,
       "2026-12-18": 41,
       "2026-12-19": 93,
-      "2026-12-20": 35
+      "2026-12-20": 43
     }
   }
 ]
